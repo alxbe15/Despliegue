@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = '4mmo-r.h.filess.io';
-$db   = 'Factory_Rent_Car_slaveplane';
-$user = 'Factory_Rent_Car_slaveplane';
-$pass = 'c7f79286114df1a27c0060f1979178466e70fa52';
+$host = '6915f5.h.filess.io';
+$db   = 'Factory_Rent_Car_ropelognow';
+$user = 'Factory_Rent_Car_ropelognow';
+$pass = '7f475477c67bac33a82ee624a7d045fcaf027fca';
 
 $mensaje = '';
 $error   = '';
