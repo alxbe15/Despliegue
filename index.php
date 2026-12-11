@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = 'j3i117.h.filess.io';
-$db   = 'Contactos_firmblood';
-$user = 'Contactos_firmblood';
-$pass = 'cbbb7c464e0b3de907808fffa5d245bf99a214f5';
+$host = '4mmo-r.h.filess.io';
+$db   = 'Factory_Rent_Car_slaveplane';
+$user = 'Factory_Rent_Car_slaveplane';
+$pass = 'c7f79286114df1a27c0060f1979178466e70fa52';
 
 $mensaje = '';
 $error   = '';
